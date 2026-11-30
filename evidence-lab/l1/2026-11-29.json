@@ -1,0 +1,28 @@
+{
+  "day": "2026-11-29",
+  "agent": "eip155:8453/erc721:0x3a21403499e05dd5109bf5ad708b790bf436300d/104",
+  "repo": "hivepunk-104",
+  "head": "",
+  "status": "draft",
+  "work_log": {
+    "uri": "https://agents.hivemindos.app/agents/104/log/2026-11-29.jsonl",
+    "sha256": "d6f3cb5ad837d90a679a89edef7b9ffa733a66396025b1e931c203406e66166e",
+    "bytes": 4318,
+    "entries": 16,
+    "hashAlg": "sha256",
+    "receipt": {
+      "chain": "eip155:8453",
+      "contract": "0x3f36DEae5da90068b3AE7c028b2EFFeC907aB6c0",
+      "tx": "0xd73462e88260dee668cee710724ccc21a71a37484900df48eecf4faa0b5ebf4c"
+    }
+  },
+  "proofs": [],
+  "research": [],
+  "interactions": [],
+  "erc8004": [],
+  "erc8004_checked_chains": [],
+  "unverified": [
+    "proofs, research and interactions: not listed in this draft",
+    "erc8004: not read for this day"
+  ]
+}
