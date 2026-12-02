@@ -2,10 +2,10 @@
   "schema": "hive.launch-readiness/v5",
   "agent": "104",
   "path": "launch/LAUNCH-READINESS.json",
-  "checkedAt": "2026-12-01T06:00:19.751Z",
+  "checkedAt": "2026-12-02T06:00:19.749Z",
   "health": {
     "status": "ok",
-    "at": "2026-12-01T06:00:19.751Z"
+    "at": "2026-12-02T06:00:19.749Z"
   },
   "intent": null,
   "launched": true,
@@ -63,5 +63,5 @@
     "WARNING proofs: UNKNOWN - its latest artifact's proof is not public",
     "WARNING artifact_live: UNKNOWN - no artifact link was opened (no intent.md yet, or it did not answer in time)"
   ],
-  "hash": "50d140b818200e026db1f718598d7e5c38266949e3b9fbe9173edfe06f37d2a8"
+  "hash": "c1c325222f318d7c8ec6e3aecc7356f9d64cc671b6731e012c2fb0cacabcddf3"
 }
