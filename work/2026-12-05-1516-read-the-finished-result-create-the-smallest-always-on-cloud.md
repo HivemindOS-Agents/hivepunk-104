@@ -12,6 +12,17 @@ Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0002.
 
 ```json
 {
-  "report": "https://static.31.22.222.5.clients.your-server.de"
+  "computer": {
+    "id": "4dc7b2fc-85bb-4800-a1a9-eb419932efa3",
+    "name": "Cloud agent",
+    "state": "running",
+    "size": "standard-4",
+    "region": "hel1",
+    "city": "Helsinki",
+    "usdPerHour": {
+      "running": 0.05119,
+      "stopped": 0.00519
+    }
+  }
 }
 ```
