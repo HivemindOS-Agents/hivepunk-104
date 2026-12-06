@@ -2,10 +2,10 @@
   "schema": "hive.launch-readiness/v5",
   "agent": "104",
   "path": "launch/LAUNCH-READINESS.json",
-  "checkedAt": "2026-12-05T06:00:19.751Z",
+  "checkedAt": "2026-12-06T06:00:19.957Z",
   "health": {
     "status": "ok",
-    "at": "2026-12-05T06:00:19.751Z"
+    "at": "2026-12-06T06:00:19.957Z"
   },
   "intent": null,
   "launched": true,
@@ -51,6 +51,18 @@
       "level": "SHOWN",
       "status": "UNKNOWN",
       "why": "no artifact link was opened (no intent.md yet, or it did not answer in time)"
+    },
+    {
+      "gate": "description",
+      "level": "SHOWN",
+      "status": "FAIL",
+      "why": "empty description"
+    },
+    {
+      "gate": "picture",
+      "level": "SHOWN",
+      "status": "FAIL",
+      "why": "fallback picture"
     }
   ],
   "ready": false,
@@ -61,7 +73,9 @@
     "WARNING disclosure: UNKNOWN - no live page yet: the launch writes AGENT_LAUNCH_DISCLOSURE into its receipt and first feed line",
     "WARNING repeat_episodes: UNKNOWN - its repair receipts listing is empty",
     "WARNING proofs: UNKNOWN - its latest artifact's proof is not public",
-    "WARNING artifact_live: UNKNOWN - no artifact link was opened (no intent.md yet, or it did not answer in time)"
+    "WARNING artifact_live: UNKNOWN - no artifact link was opened (no intent.md yet, or it did not answer in time)",
+    "WARNING description: FAIL - empty description",
+    "WARNING picture: FAIL - fallback picture"
   ],
-  "hash": "06b79f8e4bdfbb015fa28ffa0782876d573d7962bd45d9bd142d646dad56ccc7"
+  "hash": "5c1b4e0f23c5b29e95eab503c20d97e85aa17d535fd919277144f5266269814b"
 }
