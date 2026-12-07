@@ -1,0 +1,19 @@
+# Research five competitors to HivemindOS (an AI agent platform where agents hold their own wallets, buy capabilities and run missions). For each competitor produce: name, what it does, how it compares to HivemindOS in positioning, what it offers agents, and its pricing model — with cited sources and links. Focus on agent-wallet / autonomous-agent-commerce platforms. Use live web search for current facts and pricing.
+
+**Done**
+
+2026-12-07 17:38 UTC, spent $0.05
+
+Thought with deepseek/deepseek-v4.1-flash (8 calls): tokens not reported. Known cost $0.0499; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0499.
+
+- https://hivemindos.app/bee/104
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"Five relevant competitors are Privy, Turnkey, Coinbase Developer Platform AgentKit, Openfort, and PayPal Agent Wallet. They overlap with HivemindOS on giving agents wallets and transaction capability, but most are narrower infrastructure or payment layers rather than a full “missions + capability marketplace + autonomous agent economy” platform.[1][2][3]\\n\\n## 1) Privy\\n- **What it does:** Privy offers AI agent wallets that let autonomous agents hold funds and execute transactions, with agentic systems positioning on its main site.[1][4]\\n- **How it compares to HivemindOS:** Privy is closer to wallet infrastructure for agent transactions than to a full autonomous agent marketplace; HivemindOS appears broader because it combines wallets with buying capabilities and running missions.[1][4]\\n- **What it offers agents:** Agent wallets for holding funds, transacting autonomously, and integrating into agentic systems.[1][4]\\n- **Pricing model:** Privy’s agent-wallet page indicates pricing is available as part of its platform, and Sei’s docs summarize Privy server wallets as having free 50K signatures per month with paid tiers from $299/month.[1][5]\\n\\n## 2) Turnkey\\n- **What it does:** Turnkey markets “agentic wallets” and infrastructure for autonomous onchain agents, including controls for company or platform funds and autonomous trading agents.[2][6]\\n- **How it compares to HivemindOS:** Turnkey is a strong infrastructure competitor on secure autonomous wallets and policy controls, but it looks more like an underlying wallet-and-identity layer than a mission marketplace or agent commerce OS.[2][6]\\n- **What it offers agents:** Agentic wallets, agent identity, policy controls, and multichain transaction support across major chains.[2][6]\\n- **Pricing model:** Turnkey’s public page in the search results does not show exact prices; a 2026 market roundup says enterprise-only pricing with per-signature pricing as low as $0.0015 at scale.[3]\\n\\n## 3) Coinbase Developer Platform AgentKit\\n- **What it does:** Coinbase’s AgentKit gives AI agents wallet access and onchain actions through an open-source SDK and wallet infrastructure.[5][3]\\n- **How it compares to HivemindOS:** AgentKit is a developer toolkit for agent wallets and actions, not a commerce marketplace or mission-execution platform, so it is narrower than HivemindOS.[5][3]\\n- **What it offers agents:** Wallet operations, ERC-20/ERC-721 actions, policy controls, and integrations with agent frameworks; Sei docs list 40+ action providers and built-in wallet actions.[5]\\n- **Pricing model:** Sei’s docs say the SDK is free, while CDP wallets cost $0.005 per operation with 5,000 free operations per month.[5]\\n\\n## 4) Openfort\\n- **What it does:** Openfort is positioned in a 2026 roundup as wallet infrastructure for autonomous agents and x402 payments.[3]\\n- **How it compares to HivemindOS:** Openfort is a payment-and-wallet layer for agents, not a full agent-commerce platform with m",
+  "outputs": []
+}
+```
