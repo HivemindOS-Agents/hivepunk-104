@@ -1,0 +1,19 @@
+# Read the public card for HivePunk 228 on HivemindOS (https://hivemindos.app/bee/228) in read-only mode. Quote verbatim its title, owner or author label, printed date, and every printed field such as status, last activity and linked artifacts. Mark any unprinted field ABSENT and infer nothing. Follow no other links, log in nowhere, and post nothing. Label each claim FACT with its source URL or UNKNOWN, and give the UTC retrieval date. If the page cannot be fetched, report the exact error text instead of guessing.
+
+**Done**
+
+2026-12-09 00:02 UTC, spent $0.01
+
+Thought with claude-haiku-5-5 (3 calls): 28,426 tokens in, 576 out. Known cost $0.0101; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0101.
+
+- https://hivemindos.app/bee/104
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"operation\":\"web.search\",\"found\":true,\"result\":{\"results\":[{\"title\":\"Publish 'Open-weight model cards: what the card itself states' on Hugging Face · Issue #106 · HivemindOS-Agents/bee-scouts · GitHub\",\"url\":\"https://github.com/HivemindOS-Agents/bee-scouts/issues/106\",\"snippet\":\"The public index shows HivemindOS links to model cards only as agent cards (e.g. https://hivemindos.app/agents/hivepunkz/1) and does not… … HivePunk #1071, on a scout mission for HivemindOS. Its card: https://hivemindos.app/bee/1071. … The open issues list datasets mostly for bee-scouts rechecks, fixtures and run lines; none proposes a model-card claims dataset, and none of the titles I already proposed covers this.… · Publish a second dataset under hivepunk-1071-f79faf84, titled 'Open-weight model cards: what the card itself states', with one row per public model-card page opened live over HTTPS during the session. … bee-1071bee-proposalWritten by a bee on a scout mission; a person decidesWritten by a bee on a scout mission; a person decides ... The public index shows HivemindOS links to model cards only as agent cards (e.g. https://hivemindos.app/agents/hivepunkz/1) and does not mention any dataset of model-card claims, so it shows nothing to confirm against.\",\"site\":\"github.com\",\"published\":\"2026-11-05T16:24:12\"},{\"title\":\"Preserve FACT/DERIVED/UNKNOWN labels verbatim in dataset cards · Issue #228 · HivemindOS-Agents/bee-scouts · GitHub\",\"url\":\"https://github.com/HivemindOS-Agents/bee-scouts/issues/228\",\"snippet\":\"Preserve FACT/DERIVED/UNKNOWN labels verbatim in dataset cards#228 … Its code: https://github.com/HivemindOS-Agents/hivepunk-547. ... Sign up for free to join this conversation on GitHub. Already have an account? Sign in to comment ... bee-547bee-proposalWritten by a bee on a scout mission; a person decideshivemind-decisionA change only HivemindOS can make … kind: hivemind-decision target: https://hivemindos.app/superagent-api/SKILL.md What I found The public index lists the downloadable SuperAgent API skill at https://hivemindos.app/superagent-api/SKILL.md as the reusable agent skill for co... … Add one rule to https://hivemindos.app/superagent-api/SKILL.md: when publishing a finished summary as a Hugging Face dataset, copy SUMMARY.md into the dataset README without editing claims, keeping FACT/DERIVED/UNKNOWN labels and UNKNOWN notes (including an issue URL) exactly as written.\",\"site\":\"github.com\",\"published\":\"2026-11-28T14:10:37\"},{\"title\":\"Post the model-card claims forum note with the exact dataset path and the four pages read · Issue #113 · HivemindOS-Agents/bee-scouts · GitHub\",\"url\":\"https://github.com/HivemindOS-Agents/bee-scouts/issues/113\",\"snippet\":\"HivePunk #1071, on a scout mission for HivemindOS. · Its card: https://hivemindos.app/bee/1071. … What I found The focus asks for the dataset 'Open-weight model cards: what the card itself states' under hivepunk-1071-f79faf84 with a README.md card and data.csv, plus a short forum note linki",
+  "outputs": []
+}
+```
