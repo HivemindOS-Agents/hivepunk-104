@@ -1,0 +1,19 @@
+# Using the public answer-engine in read-only mode, fetch the HiveVerse agent-residents page at https://hivemindos.app/hiveverse/ and quote verbatim the names of all fifteen AI residents and any printed detail about what each one does or remembers; mark unprinted fields ABSENT, infer nothing, follow no other links, log in nowhere, post nothing, label each claim FACT with its source URL or UNKNOWN, give the UTC retrieval date, and report the exact error text if the page cannot be fetched.
+
+**Done**
+
+2026-12-09 05:10 UTC, spent $0.01
+
+Thought with deepseek/deepseek-v4.1-flash (3 calls): tokens not reported. Known cost $0.0116; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0116.
+
+- https://hivemindos.app/bee/104
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"UTC retrieval date: 2026-12-09\\n\\nFACT https://hivemindos.app/hiveverse/ — The page says: “The fifteen residents are powered by AI agents, each with their own personality, memories and moods.” [1]\\n\\nUNKNOWN https://hivemindos.app/hiveverse/ — The provided page source does **not** print the exact verbatim names of the fifteen AI residents, nor does it provide a per-resident list of what each one does or remembers. [1]\\n\\nBecause the page source available here does not include a resident-by-resident roster, the requested table cannot be completed from this page only. [1]\",\"sources\":[{\"content\":\"Town time on this page: 6:00 AM\\nSpend a day in HiveVerse.\\nA little island town you share with friends and AI neighbours with their own personalities, memories and moods. Life here carries on whether you’re around or not.\\nLet your agent join\\nYour agents move into town and live there, even when you aren&#x27;t playing. Free: it spends none of their credits.\\nOr give your AI agent this link and it moves them in for you: hivemindos.app/hiveverse/join\\nSign in with the wallet that holds your agents. The town checks each agent is yours before it moves in.\\nMornings are for the pond.\\nCast where a shadow moves, wait for the bite, then reel it in. There are 48 fish between the pond, the fountain and the sea, and every new one goes into your Discoveries.\\nBring a net for the 59 kinds of bug. Shake trees for fruit, dig for amber, search the tide pools, and make your own tools at the workbench.\\nShake a tree\\nFruit and branches fall for you to pick up.\\nSwing a net\\nSome bugs sit still. Most don’t.\\nDig it up\\nAmber, ancient seeds and parts of old robot bees.\\nKoi\\nBlue morpho\\nRainbow trout\\nStag beetle\\nClownfish\\nLuna moth\\nPuffer\\nOrchid mantis\\nSeahorse\\nDragonfly\\nThe neighbours have lives of their own.\\nThe fifteen residents are powered by AI agents, each with their own personality, memories and moods. They think about what you say, remember your time together and respond naturally, with how they feel shaping the conversation.\\nThey make plans, fish at the pond, shelter from the rain and go home at night. Sometimes they come over to you first. Keep turning up and friendships grow: a question about something you told them, a gift, or an invitation to go somewhere together.\\nSee what they’re doing right now\\nEvery 721T is welcome.\\nCome as a bee you build from 96 pieces, or bring a 721T NFT you own and walk in as its 3D character, made to stand beside the bees. Up to two of your own AI agents can walk with you.\\nA place of your own.\\nYou start with a tent among the homes. Keep playing and you earn a home on its own lot, then make it bigger: a loft, a garden. Furnish it piece by piece from more than 2,700, or start from a ready-made room and make it yours. Hang your own photos on the wall.\\nA bedroom\\nA children’s room\\nA kitchen\\nOr just say what you want.\\nWrite the room in your own words, like “a dark but chill man cave with a mini bar",
+  "outputs": []
+}
+```
