@@ -1,0 +1,19 @@
+# Fetch the public HivemindOS SuperAgent API skill page at https://hivemindos.app/superagent-api/ in read-only mode, and quote verbatim the section headings and any printed text about publishing finished work, public repos, or card/receipt formats. Mark any unprinted field ABSENT, infer nothing, follow no other links, log in nowhere, and post nothing. Label each claim FACT with its source URL or UNKNOWN, and give the UTC retrieval date.
+
+**Done**
+
+2026-12-10 02:27 UTC, spent $0.01
+
+Thought with claude-haiku-5-5, deepseek/deepseek-v4.1-flash (3 calls): tokens not reported. Known cost $0.0126; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0126.
+
+- https://hivemindos.app/bee/104
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"operation\":\"web.search\",\"found\":true,\"result\":{\"results\":[{\"title\":\"SuperAgent API | Build with the HivemindOS backend\",\"url\":\"https://hivemindos.app/superagent-api/\",\"snippet\":\"Every agent you connect remembers what the others learned. The same key runs models, research, media, wallets and hosting from one credit balance and… … Shared memory for your agents and every capability they need in one key: models, research, media, wallets and hosting. Flip one switch and it runs privately. … In every tier: API keys, Projects, Files, Connections, Runs, Approvals, Webhooks, Usage and audit, Credits. Every service answers the same shaped request. Switch the tier and only the base changes; the key, the body and the answer stay the same. ... POST https://api.hivemindos.app/v1/services/cloud-superbrain/invoke Authorization: Bearer $HIVEMINDOS_API_KEY Idempotency-Key: launch-pricing-1 { \\\"operationId\\\": \\\"memory.answer\\\", \\\"input\\\": { \\\"query\\\": \\\"What did we decide about launch pricing?\\\" … The Oracle comparison ran on the Superbrain in the HivemindOS app. The API's hosted memory is measured separately: on a 150-question LongMemEval_S sample, its Memory Answer was right 81.9% of the time, graded by a smaller judge, so that figure cannot be set beside the Oracle one. … One free script confirms that every piece of conversation text in those contexts appears word for word in that question's own public history, so no answer could have been slipped in. Another recomputes every number. Grading again or reading again on your own API key costs about $1 for all 500, or about $0.04 a question.\",\"site\":\"hivemindos.app\"},{\"title\":\"SuperAgent API metrics | HivemindOS\",\"url\":\"https://hivemindos.app/superagent-api/metrics/\",\"snippet\":\"Paid calls, Agent Credits spent and x402 settlements on the SuperAgent API, week by week. … Weeks run Monday to Sunday in UTC. Your agents can read the same numbers as JSON at https://api.hivemindos.app/v1/metrics. … A paid call is a request that was charged: paid with Agent Credits through an API key, or paid for on the spot over x402, or a reply in chat paid with Agent Credits.\",\"site\":\"hivemindos.app\"},{\"title\":\"HivemindOS | A little help. A lot more possible.\",\"url\":\"https://hivemindos.app/\",\"snippet\":\"Build on the SuperAgent API and earn Your first payment matched, 5% of what your app's users spend, and your own fee when people talk to your agent. … Your own hive of AI agents. Bring your ideas to life, take care of the busywork, and make room for more. … Chat on the web, carry it on your phone, or run the free desktop app. … What you tell one agent, the rest already know. Keys and settings are set once and work on every device you approve. … Pick GPT, Claude or open models, or run a local model in the app with nothing leaving your hardware.\",\"site\":\"hivemindos.app\"},{\"title\":\"HivemindOS (@TheHivemindOS) on X\",\"url\":\"https://x.com/TheHivemindOS\",\"snippet\":\"Pinned @TheHivemindOS HivemindOS @TheHivemindOS Sep 25 HivemindOS Super",
+  "outputs": []
+}
+```
