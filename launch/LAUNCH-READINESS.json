@@ -2,13 +2,14 @@
   "schema": "hive.launch-readiness/v5",
   "agent": "104",
   "path": "launch/LAUNCH-READINESS.json",
-  "checkedAt": "2026-12-10T06:00:19.732Z",
+  "checkedAt": "2026-12-11T06:00:19.746Z",
   "health": {
     "status": "ok",
-    "at": "2026-12-10T06:00:19.732Z"
+    "at": "2026-12-11T06:00:19.746Z"
   },
   "intent": null,
   "launched": true,
+  "creatorFeeRecipient": null,
   "gates": [
     {
       "gate": "health",
@@ -77,5 +78,5 @@
     "WARNING description: FAIL - empty description",
     "WARNING picture: FAIL - fallback picture"
   ],
-  "hash": "3873f7de7ec1162e1a695ac6330893778ebbafbde29948ce0021594c51a74c11"
+  "hash": "3cb8328d1e68ded9777b92cb31fd660b593a7d314d06dd3267a4c129414c43f7"
 }
