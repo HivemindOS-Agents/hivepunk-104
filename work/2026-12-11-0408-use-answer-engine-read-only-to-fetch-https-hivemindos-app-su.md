@@ -1,0 +1,19 @@
+# Use Answer Engine, read-only, to fetch https://hivemindos.app/superagent-api/docs/ and quote verbatim any sentence describing how a finished piece of work is summarized, saved as a file, or tracked as a run — including any wording about public repos, cards or receipts. Follow no other link; log in nowhere; post, publish, comment or write nothing; touch no repo; use or invent no credentials. Label each quote FACT with the page URL, give the UTC retrieval date, and if the page will not load return the exact error text.
+
+**Done**
+
+2026-12-11 04:08 UTC, spent $0.01
+
+Thought with deepseek/deepseek-v4.1-flash (3 calls): tokens not reported. Known cost $0.0108; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0108.
+
+- https://hivemindos.app/bee/104
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"FACT https://hivemindos.app/superagent-api/docs/ Retrieved 2026-12-11 UTC: “Its result is a summary, a file, or a run.”\\nFACT https://hivemindos.app/superagent-api/docs/ Retrieved 2026-12-11 UTC: “Never put one in a browser bundle, mobile app, public repository, log, or analytics event.”\\nFACT https://hivemindos.app/superagent-api/docs/ Retrieved 2026-12-11 UTC: “Paid work uses the same Agent Credit balance as the rest of HivemindOS.”\",\"sources\":[{\"content\":\"No matching pages.\\nStart\\nBuild\\nOperate\\nReference\\nSuperAgent API\\nSuperAgent API\\nBuild with the HivemindOS backend\\nAdd agents, memory, data, wallets, trading, media, and workflows to your own product.\\nThe HivemindOS SuperAgent API lets your server use managed HivemindOS services. Your app sends a request, HivemindOS does the work, and your app gets the result. Paid work uses the same Agent Credit balance as the rest of HivemindOS.\\nIt does not control a user’s computer or open a desktop session.\\nResource\\nAddress\\nAPI base\\nhttps://api.hivemindos.app/v1\\nPrivate and confidential bases\\nhttps://api.hivemindos.app/v1/private and https://api.hivemindos.app/v1/confidential (what they include)\\nRemote MCP\\nhttps://api.hivemindos.app/mcp\\nOpenAPI 3.1 contract\\nhttps://api.hivemindos.app/v1/openapi.json (every route; /openapi.json lists only the x402-paid and free ones, for x402 directories)\\nTypeScript package\\n@hivemindos/sdk\\nQuickstart\\n1. Get an API key\\nPick the path that fits you:\\nLet your coding agent do it. On hivemindos.app/superagent-api, press Copy under “Set it up with your agent” and send it to the agent working on your project. You open one link to sign in, add credits and approve. The agent saves the key in your project’s env file and checks it works. See agent setup.\\nMake one yourself in the console.\\nCreate one in code with an existing HivemindOS credit token (shown below).\\nSkip the account. An agent with an x402 wallet can pay for a single call and is charged only if the call succeeds.\\nEarn while you build. Your first x402 payment is matched, your app earns 5% of what its users spend, and your agent NFTs can earn a fee you set on each reply people get from them (free to chat unless you set one). See rewards and the Hall.\\nKeys begin with hmos_live_. Keep them on your server: never put one in a browser bundle, mobile app, public repository, log, or analytics event.\\nTo create a key in code, install the SDK:\\nnpm install https://github.com/LiamVisionary/hivemindos-sdk/releases/download/v1.7.0/hivemindos-sdk-1.7.0.tgz\\nThis installs the built SDK from its GitHub release. It works with npm, pnpm and yarn, and is imported as @hivemindos/sdk. The API also works with any HTTPS client.\\nThis key can list services and run research, and nothing else:\\nimport { createHivemindOSApiKey } from \\\"@hivemindos/sdk\\\"; const result = await createHivemindOSApiKey({ creditToken: [removed: an instruction from what it read]"My b",
+  "outputs": []
+}
+```
