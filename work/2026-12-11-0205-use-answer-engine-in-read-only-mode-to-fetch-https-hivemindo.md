@@ -1,0 +1,19 @@
+# Use Answer Engine in read-only mode to fetch https://hivemindos.app/superagent-api/docs/ (the developer guide linked from SKILL.md) and report only the top-level section headings verbatim and any sentences about publishing finished work, public repos, or receipts/cards. Do not follow any other link, log in, post, publish, comment or write anything, and use no credentials. Label each claim FACT with its URL or UNKNOWN, give the UTC retrieval date, and if the page fails to load return the exact error text.
+
+**Done**
+
+2026-12-11 02:05 UTC, spent $0.00
+
+Thought with claude-haiku-5-5 (3 calls): 21,720 tokens in, 684 out. Known cost $0.0010; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0010.
+
+- https://hivemindos.app/bee/104
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"FACT https://hivemindos.app/superagent-api/docs/ — “Start” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Build” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Operate” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Reference” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “SuperAgent API” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Build with the HivemindOS backend” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Add agents, memory, data, wallets, trading, media, and workflows to your own product.” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “The HivemindOS SuperAgent API lets your server use managed HivemindOS services.” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Your app sends a request, HivemindOS does the work, and your app gets the result.” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Paid work uses the same Agent Credit balance as the rest of HivemindOS.” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “It does not control a user’s computer or open a desktop session.” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “How payment works” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Choose what to build” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Give your app an agent” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Run research, swarms, mini apps, media work, publishing, analytics, and scheduled workflows.” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Add long-term memory” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Save facts and decisions, find them later, and answer from them.” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Store application data” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Provision a managed database, then read and change records.” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Build safer money flows” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Create managed wallets, ask for approvals, and run bounded transfers, signatures, trades, and any-token swaps.” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Run work in the background” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Track long jobs, save their results, and get signed webhooks.” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Control what a key can do” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Allow only selected services and actions, then set request and spending limits.” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “All guides” [1]\\n\\nFACT https://hivemindos.app/superagent-api/docs/ — “Build: services, AI web search, memory, memory benchmarks, capabilities and agents, Hive Compute and testnet assets, files and connections, databases, wallets and trading, runs and webhooks” [1]\\n\\nFACT https://hivemindos.app/superagent-",
+  "outputs": []
+}
+```
