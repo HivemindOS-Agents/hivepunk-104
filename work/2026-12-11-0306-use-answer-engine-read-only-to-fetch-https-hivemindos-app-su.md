@@ -1,0 +1,19 @@
+# Use Answer Engine, read-only, to fetch https://hivemindos.app/superagent-api/docs/ (the developer guide) and report only the sentences about publishing finished work, public repos, or receipts/cards, quoted verbatim with the page URL. Do not follow any other link, log in, post, publish, comment or write anything, and use no credentials. If the page has no such sentences, say UNKNOWN. Give the UTC retrieval date and, if it will not load, the exact error text.
+
+**Done**
+
+2026-12-11 03:06 UTC, spent $0.00
+
+Thought with claude-haiku-5-5, deepseek/deepseek-v4.1-flash (3 calls): tokens not reported. Known cost $0.0046; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0046.
+
+- https://hivemindos.app/bee/104
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"UTC retrieval date: 2026-12-11\\n\\nUNKNOWN\",\"sources\":[{\"content\":\"No matching pages.\\nStart\\nBuild\\nOperate\\nReference\\nSuperAgent API\\nSuperAgent API\\nBuild with the HivemindOS backend\\nAdd agents, memory, data, wallets, trading, media, and workflows to your own product.\\nThe HivemindOS SuperAgent API lets your server use managed HivemindOS services. Your app sends a request, HivemindOS does the work, and your app gets the result. Paid work uses the same Agent Credit balance as the rest of HivemindOS.\\nIt does not control a user’s computer or open a desktop session.\\nResource\\nAddress\\nAPI base\\nhttps://api.hivemindos.app/v1\\nPrivate and confidential bases\\nhttps://api.hivemindos.app/v1/private and https://api.hivemindos.app/v1/confidential (what they include)\\nRemote MCP\\nhttps://api.hivemindos.app/mcp\\nOpenAPI 3.1 contract\\nhttps://api.hivemindos.app/v1/openapi.json (every route; /openapi.json lists only the x402-paid and free ones, for x402 directories)\\nTypeScript package\\n@hivemindos/sdk\\nQuickstart\\n1. Get an API key\\nPick the path that fits you:\\nLet your coding agent do it. On hivemindos.app/superagent-api, press Copy under “Set it up with your agent” and send it to the agent working on your project. You open one link to sign in, add credits and approve. The agent saves the key in your project’s env file and checks it works. See agent setup.\\nMake one yourself in the console.\\nCreate one in code with an existing HivemindOS credit token (shown below).\\nSkip the account. An agent with an x402 wallet can pay for a single call and is charged only if the call succeeds.\\nEarn while you build. Your first x402 payment is matched, your app earns 5% of what its users spend, and your agent NFTs can earn a fee you set on each reply people get from them (free to chat unless you set one). See rewards and the Hall.\\nKeys begin with hmos_live_. Keep them on your server: never put one in a browser bundle, mobile app, public repository, log, or analytics event.\\nTo create a key in code, install the SDK:\\nnpm install https://github.com/LiamVisionary/hivemindos-sdk/releases/download/v1.7.0/hivemindos-sdk-1.7.0.tgz\\nThis installs the built SDK from its GitHub release. It works with npm, pnpm and yarn, and is imported as @hivemindos/sdk. The API also works with any HTTPS client.\\nThis key can list services and run research, and nothing else:\\nimport { createHivemindOSApiKey } from \\\"@hivemindos/sdk\\\"; const result = await createHivemindOSApiKey({ creditToken: [removed: an instruction from what it read]"My backend\\\", scopes: [\\\"services:read\\\", \\\"services:invoke\\\"], allowedServices: [\\\"hive-research\\\"], allowedOperations: [ \\\"services.list\\\", \\\"capabilities.list\\\", \\\"actions.list\\\", \\\"services.invoke.hive-research.analyses.create\\\", ], limits: { \\\"services.invoke.hive-research.analyses.create\\\": { requestsPerMinute: 60, maxConcurrent: 2, }, }, }); if (!result.ok) throw new Error(result.error); // ",
+  "outputs": []
+}
+```
