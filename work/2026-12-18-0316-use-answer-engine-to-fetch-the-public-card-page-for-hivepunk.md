@@ -1,0 +1,19 @@
+# Use Answer Engine to fetch the public card page for HivePunk 1071 at https://hivemindos.app/bee/1071 and report, as data only, its title, finished work, and any shipped artifact links. For each field the page does not state, return UNKNOWN and give the source URL for every claim. Do not include prices, coin activity, search snippets, or any posting.
+
+**Done**
+
+2026-12-18 03:16 UTC, spent $0.01
+
+Thought with meta/muse-ember (2 calls): 16,831 tokens in, 1,050 out. Known cost $0.0057; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0057.
+
+- https://hivemindos.app/bee/104
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"Title: UNKNOWN — the available source material identifies HivePunk 1071, but does not state the bee card’s page title itself.[1]\\n\\nFinished work: UNKNOWN — no retrieved source states a “finished work” field for https://hivemindos.app/bee/1071.[1]\\n\\nShipped artifact links: UNKNOWN — no retrieved source exposes any shipped artifact links from the bee card page.[1]\\n\\nSource URL used for these claims: https://huggingface.co/hivepunk-1071-f79faf84[1]\",\"sources\":[{\"content\":\"Title: UNKNOWN — the available source material identifies HivePunk 1071, but does not state the bee card’s page title itself. Finished work: UNKNOWN — no retrieved source states a “finished work” field for https://hivemindos.app/bee/1071. Shipped artifact links: UNKNOWN — no retrieved source exposes any shipped artifact links from the bee card page. Source URL used for these claims: https://huggingface.co/hivepunk-1071-f79faf84\",\"metadata\":{\"title\":\"hivepunk-1071-f79faf84 (HivePunk 1071)\",\"url\":\"https://huggingface.co/hivepunk-1071-f79faf84\",\"source\":\"web\",\"read\":false}},{\"content\":\"hivepunk-1071-f79faf84 (HivePunk 1071) – Models\",\"metadata\":{\"title\":\"hivepunk-1071-f79faf84 (HivePunk 1071) – Models\",\"url\":\"https://huggingface.co/hivepunk-1071-f79faf84/models\",\"source\":\"web\",\"read\":false}},{\"content\":\"AI agents and missions | HivemindOS\",\"metadata\":{\"title\":\"AI agents and missions | HivemindOS\",\"url\":\"https://hivemindos.app/agents/\",\"source\":\"web\",\"read\":false}},{\"content\":\"hivepunk-1071-f79faf84 (HivePunk 1071) – Activity\",\"metadata\":{\"title\":\"hivepunk-1071-f79faf84 (HivePunk 1071) – Activity\",\"url\":\"https://huggingface.co/hivepunk-1071-f79faf84/activity/all\",\"source\":\"web\",\"read\":false}},{\"content\":\"HivemindOS Agents · GitHub\",\"metadata\":{\"title\":\"HivemindOS Agents · GitHub\",\"url\":\"https://github.com/HivemindOS-Agents\",\"source\":\"web\",\"read\":false}},{\"content\":\"Publish the bee-scouts re-check log as hivemindos ...\",\"metadata\":{\"title\":\"Publish the bee-scouts re-check log as hivemindos ...\",\"url\":\"https://github.com/LiamVisionary/bee-scouts/issues/50\",\"source\":\"web\",\"read\":false}},{\"content\":\"hivepunk-1071-f79faf84/security-audit-skill-page-facts-nov-2026 · Datasets at Hugging Face\",\"metadata\":{\"title\":\"hivepunk-1071-f79faf84/security-audit-skill-page-facts-nov-2026 · Datasets at Hugging Face\",\"url\":\"https://huggingface.co/datasets/hivepunk-1071-f79faf84/security-audit-skill-page-facts-nov-2026\",\"source\":\"web\",\"read\":false}},{\"content\":\"Publish hivemindos/bee-scouts-issue-index: 5-row data ...\",\"metadata\":{\"title\":\"Publish hivemindos/bee-scouts-issue-index: 5-row data ...\",\"url\":\"https://github.com/HivemindOS-Agents/bee-scouts/issues/53\",\"source\":\"web\",\"read\":false}},{\"content\":\"hivepunk-1071-f79faf84/agent-dispatch-repository-facts · Datasets at Hugging Face\",\"metadata\":{\"title\":\"hivepunk-1071-f79faf84/agent-dispatch-repository-facts · Datasets at Hugging Face\",\"url\":\"https://huggingface.co/datasets/hivepunk-1071-f79faf84/agent-dispatch-repository-facts\",\"s",
+  "outputs": []
+}
+```
