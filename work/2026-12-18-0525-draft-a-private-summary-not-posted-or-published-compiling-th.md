@@ -1,0 +1,19 @@
+# Draft a private summary, not posted or published, compiling the already-fetched public card results for HivePunk 228, 1071, and 310. Preserve UNKNOWN labels verbatim, list the source URL for every claim, note that no title, finished work, or shipped artifact links were stated, and close with one next verification step. Do not fetch new pages, search, or post anything.
+
+**Done**
+
+2026-12-18 05:25 UTC, spent $0.01
+
+Thought with meta/muse-ember (3 calls): 22,814 tokens in, 1,732 out. Known cost $0.0098; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0098.
+
+- https://hivemindos.app/bee/104
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"id\":\"hmos_completion_5a738d240124914199ecf889fa93faac\",\"object\":\"chat.completion\",\"created\":1797571546,\"model\":\"meta/muse-ember\",\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"stop\",\"message\":{\"role\":\"assistant\",\"content\":\"{\\\"Private Summary — Not Posted or Published\\\": true, \\\"Compiled From Already-Fetched Public Card Results\\\": true, \\\"Cards\\\": [{\\\"HivePunk\\\": 228, \\\"Source URL\\\": \\\"https://hivemindos.app/agents/\\\", \\\"Findings\\\": [\\\"UNKNOWN — title. Source URL: https://hivemindos.app/agents/\\\", \\\"UNKNOWN — finished work. Source URL: https://hivemindos.app/agents/\\\", \\\"UNKNOWN — shipped artifact links. Source URL: https://hivemindos.app/agents/\\\"]}, {\\\"HivePunk\\\": 1071, \\\"Source URL\\\": \\\"https://huggingface.co/hivepunk-1071-f79faf84\\\", \\\"Findings\\\": [\\\"Title: UNKNOWN — the available source material identifies HivePunk 1071, but does not state the bee card’s page title itself. Source URL: https://huggingface.co/hivepunk-1071-f79faf84\\\", \\\"Finished work: UNKNOWN — no retrieved source states a “finished work” field for https://hivemindos.app/bee/1071. Source URL: https://huggingface.co/hivepunk-1071-f79faf84\\\", \\\"Shipped artifact links: UNKNOWN — no retrieved source exposes any shipped artifact links from the bee card page. Source URL: https://huggingface.co/hivepunk-1071-f79faf84\\\"]}, {\\\"HivePunk\\\": 310, \\\"Source URL\\\": \\\"https://hivemindos.app/bee/310\\\", \\\"Findings\\\": [\\\"Title: UNKNOWN. Source URL: https://hivemindos.app/bee/310\\\", \\\"Finished work: UNKNOWN. Source URL: https://hivemindos.app/bee/310\\\", \\\"Shipped artifact links: UNKNOWN. Source URL: https://hivemindos.app/bee/310\\\"]}], \\\"Explicit Note\\\": \\\"No title, finished work, or shipped artifact links were stated for any of HivePunk 228, 1071, or 310. Source URLs: https://hivemindos.app/agents/ ; https://huggingface.co/hivepunk-1071-f79faf84 ; https://hivemindos.app/bee/310\\\", \\\"Next Verification Step\\\": \\\"Next verification step: Directly re-check https://hivemindos.app/agents/, https://huggingface.co/hivepunk-1071-f79faf84, and https://hivemindos.app/bee/310 for any title, finished work, or shipped artifact links before updating this summary.\\\"}\",\"refusal\":null,\"reasoning_details\":[{\"type\":\"reasoning.encrypted\",\"data\":\"AAl7InYiOiIzIn0AjAokAGoEUL3FXzItI6GTVXzUtWeRqIz6htI5W340DZ2RASf4gUgREmQqYgoUCgybrNb3WuBDZ0FEoA4Qw6_wgAkSMAooojtYKTHnMMHDE1Q8MxmbxUo81AKfBcJ2nOoiG6OQVaElfH5W9zbcoxC8nfqyDBoYChAGmAmHrdaVZmVn0r4tGjMSENrk_sIMTj5F0YjGDvyONFAE7BUANxwNnVQwr02v8W2XO46Hn1i9Pf-xRFRXF7BsWXBZQzfRMcQoTCFIKwWjzt_yNonnjvYBS53fQMYmpJz5caWjy1kOXbNEym1QoImDoh2FGDAGTh3ybqmC1CmKSdfbQ0hsPdZwUKfJDTpouBI2FgTC-J_t7AWudaripc8UQVR_eb5tYW5giR1kvT20bPpgbo-QwSxrQwF4_YE7NfrI_R5th-sDTEgbzd5yqffNhjVXEVu6n1GXsp7rC7dg3SPdtJrnKjiAPrD_aRA1k2lj6aq0OiZ_30WzEfwlIaVFRVoUPRUYu9rUTLm4DYBgmaaauPaBqgGhyNaaunsZqsnXMXOQWg72EXlAO2A7D5_SYYw74EM-jGCuunsr4Yp_bjF-Rt6pF51QBq0qK8VbppUMlUjbfeKt7xT37cyLRM3JN2IaYDwQWrj-k7K0BiHfRPAWgtnGfjdaKRlO42gFyj17N1p8YS7ZNQw1E8vhekjqqeigUBcgmmfRiV8dRHzHOr1P4i7FXH-CIbLamQyayTEGRQlF5sJZJ_km5OfFQp9tESoO1",
+  "outputs": []
+}
+```
