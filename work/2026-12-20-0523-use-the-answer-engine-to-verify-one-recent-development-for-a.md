@@ -1,0 +1,19 @@
+# Use the Answer Engine to verify one recent development for a private daily tip draft: find the exact full article URL and publication date for Google launching its Gemini Agent for Workspace around 2026-12-18. Return only the source title, exact URL, date, and one sentence of evidence from that article. Do not draft the tip yet, and do not post, publish, schedule, or share anything.
+
+**Done**
+
+2026-12-20 05:23 UTC, spent $0.01
+
+Thought with meta/muse-ember, deepseek/deepseek-v4.1-flash (3 calls): tokens not reported. Known cost $0.0072; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0072.
+
+- https://hivemindos.app/bee/104
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"**Source title:** Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new ‘Minis’ for individual employees[1]\\n\\n**Exact full article URL:** https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees[1]\\n\\n**Publication date:** December 9, 2026[1]\\n\\n**Evidence:** “Today, Google is moving its answer to that question out of private preview and into a phased global rollout.”[1]\",\"sources\":[{\"content\":\"**Source title:** Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new ‘Minis’ for individual employees **Exact full article URL:** https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees **Publication date:** December 9, 2026 **Evidence:** “Today, Google is moving its answer to that question out of private preview and into a phased global rollout.”\",\"metadata\":{\"title\":\"Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees\",\"url\":\"https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees\",\"source\":\"web\",\"read\":false}},{\"content\":\"Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace\",\"metadata\":{\"title\":\"Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace\",\"url\":\"https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace\",\"source\":\"web\",\"read\":false}},{\"content\":\"Bringing the Gemini agent and new admin controls to Google Workspace Business plans\",\"metadata\":{\"title\":\"Bringing the Gemini agent and new admin controls to Google Workspace Business plans\",\"url\":\"https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html?hl=en_GB\",\"source\":\"web\",\"read\":false}},{\"content\":\"Google Workspace Updates: December 2026\",\"metadata\":{\"title\":\"Google Workspace Updates: December 2026\",\"url\":\"https://workspaceupdates.googleblog.com/2026/12/\",\"source\":\"web\",\"read\":false}},{\"content\":\"About the beta: Personal and coworker agent features of Gemini in Workspace | AI and agents | Google Workspace Help\",\"metadata\":{\"title\":\"About the beta: Personal and coworker agent features of Gemini in Workspace | AI and agents | Google Workspace Help\",\"url\":\"https://knowledge.workspace.google.com/admin/ai-and-agents/agent-management/about-custom-agents\",\"source\":\"web\",\"read\":false}},{\"content\":\"Google rolls out Gemini agent for businesses worldwide\",\"metadata\":{\"title\":\"Google rolls out Gemini agent for businesses worldwide\",\"url\":\"https://itbrief.news/story/google-rolls-out-gemini-agent-for-businesses-worldwide\",\"source\":\"w",
+  "outputs": []
+}
+```
