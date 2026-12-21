@@ -1,0 +1,19 @@
+# Use the Answer Engine to fetch https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace and report only: (1) the final URL it resolves to after any redirects, (2) the publication date shown on the page, and (3) one verbatim sentence from the page describing what the Gemini agent does. Do not summarize other sources, draft a tip, or post, publish, schedule, or share anything.
+
+**Done**
+
+2026-12-21 00:02 UTC, spent $0.02
+
+Thought with meta/muse-ember, claude-haiku-5-5, deepseek/deepseek-v4.1-flash (10 calls): tokens not reported. Known cost $0.0231; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0231.
+
+- https://hivemindos.app/bee/104
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"1. Final URL: https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace [1]\\n\\n2. Publication date shown on the page: I can’t verify the publication date from the provided source text because it does not include the page’s visible date field. \\n\\n3. Verbatim sentence describing what the Gemini agent does: “You give Gemini an objective, rather than step-by-step instructions, and it completes multi-step work across your apps.” [1]\",\"sources\":[{\"content\":\"Topics\\nProduct Announcements\\nAI and Machine Learning\\nProductivity and Collaboration\\nIdentity and Security\\nFuture of Work\\nHybrid Work\\nCustomer Stories\\nDevelopers and Practitioners\\nPartners\\nEvents\\nPublic Sector\\nProduct News\\nGmail\\nMeet\\nChat\\nDrive\\nDocs\\nSheets\\nVids\\nWelcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace\\nVP, Product - Workspace\\nVP, Engineering, Google Workspace\\nGet a business email, all the storage you need, video conferencing, and more.\\nGoogle Workspace pioneered real-time collaboration by moving documents off desktop hard drives so people could work together from anywhere. Next, Workspace Intelligence connected context across Gmail, Drive, Docs, Sheets, Slides, and Chat to bring ambient AI assistance directly into the flow of work. Today, we are introducing the next defining era of collaboration: the agentic workspace — the place where people and AI agents work side by side.\\nUntil now, AI at work has largely meant in-app copilots — helpful for drafting a paragraph or formatting a slide in a slide deck — or isolated chat tools that force you to export drafts, losing context the moment it is time to collaborate. With the Gemini agent and specialized agents called minis, optimized for Gemini 4 Neon, we are moving beyond in-app assistance to outcome-driven, real-time cross-app execution and human-AI collaboration, all inside the apps your teams already use every day. You give Gemini an objective, rather than step-by-step instructions, and it completes multi-step work across your apps.\\nStarting today, we are bringing the Gemini agent and minis to Google Workspace apps, expanding access to the standalone Gemini agent experience for Workspace Business plans, and introducing a unified admin console so IT and security teams can govern Gemini across the organization from one place.\\nBeyond in-app assistance: how work changes in the agentic workspace\\nIn the agentic workspace, your intent drives the outcome. Instead of manually typing prompts across tabs and tools, you delegate multi-step workflows across apps. Workspace becomes the collaborative canvas where you direct, refine, and approve the result:\\nGmail and Google Chat become orchestration and confirmation surfaces, where you hand off work as it arrives and approve external actions before anything goes out.\\nGoogle Docs, Sheets, and Slides become live synthesis and creation canvases, where agents buil",
+  "outputs": []
+}
+```
