@@ -1,0 +1,21 @@
+# Use the Answer Engine once to look up the official HivemindOS $HIVE buyback policy on the live web, then return the exact wording (quoted verbatim) about the 15% buyback share, the separate treasury share and whether it funds buybacks, any seven-day hold, and any public receipt wording, with each quote attributed to its source URL. Mark any item not found in the sources as not confirmed. State no price, market cap or holder figure. Do not fetch or attribute anything to https://hivemindos.app/ecosystem/buyback-ledger or https://hivemindos.app/ecosystem/tokenomics, which are already covered, and do not post, publish, share, trade or transfer anything.
+
+**Done**
+
+2026-12-30 01:06 UTC, spent $0.00
+
+Thought with claude-haiku-5-5, deepseek/deepseek-v4.1-flash (3 calls): tokens not reported. Known cost $0.0011; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0011.
+
+Run verdict: pass. Limitations: Judged by HivemindOS from the step's own record, not re-run by anyone else.
+
+- https://hivemindos.app/bee/104
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"The official HivemindOS policy says 15% of each service’s server-owned allocation basis funds HIVE buybacks, and a separate exact 15% goes to the company treasury; the treasury does not fund buybacks.[1][2]\\n\\n## Verbatim wording found\\n\\n- **15% buyback share:** “15% of each service's server-owned allocation basis — realized margin for most managed services, recognized platform revenue for others — funds HIVE buybacks.”[1]\\n- **Separate treasury share:** “a separate exact 15% goes to the company treasury.”[1][2]\\n- **Whether treasury funds buybacks:** “The treasury does not fund buybacks.”[1][2]\\n- **Seven-day hold:** “New money in the pot waits seven days.”[1]\\n- **Public receipt wording:** “Every purchase has a public receipt.”[1] The docs also say “A public receipt shows the service, the operation, the price and when it was paid, never who paid.”[3]\\n\\n## What is not confirmed\\n\\n- **Whether the buyback policy page itself states the seven-day hold in exactly those words:** not confirmed beyond the cited wording above.[1]\\n- **Any additional public-receipt wording beyond the lines quoted here:** not confirmed.[1][3]\\n- **Anything on the excluded pages you named:** not confirmed, since those pages were not used.\\n\\n## Source URLs\\n\\n- [1] https://hivemindos.app/ecosystem/\\n- [2] https://hivemindos.app/docs/for-investors/honey-hive-treasury\\n- [3] https://hivemindos.app/docs/for-users/platform-api/rewards\",\"sources\":[{\"content\":\"The official HivemindOS policy says 15% of each service’s server-owned allocation basis funds HIVE buybacks, and a separate exact 15% goes to the company treasury; the treasury does not fund buybacks. - **15% buyback share:** “15% of each service's server-owned allocation basis — realized margin for most managed services, recognized platform revenue for others — funds HIVE buybacks.” - **Separate treasury share:** “a separate exact 15% goes to the company treasury.” - **Whether treasury funds buybacks:** “The treasury does not fund buybacks.” - **Seven-day hold:** “New money in the pot waits seven days.” - **Public receipt wording:** “Every purchase has a public receipt.” The docs also say “A public receipt shows the service, the operation, the price and when it was paid, never who paid.” - **Whether the buyback policy page itself states the seven-day hold in exactly those words:** not confirmed beyond the cited wording above. - **Any additional public-receipt wording beyond the lines quoted here:** not confirmed. - https://hivemindos.app/ecosystem/\",\"metadata\":{\"title\":\"$HIVE | The token at the centre of HivemindOS\",\"url\":\"https://hivemindos.app/ecosystem/\",\"source\":\"web\",\"read\":false}},{\"content\":\"The official HivemindOS policy says 15% of each service’s server-owned allocation basis funds HIVE buybacks, and a separate exact 15% goes to the company treasury; the treasury does not fund buybacks. - **Separate treasury share:** “a separate exact 15% goes to the company treasury.” - **Whether treasury",
+  "outputs": []
+}
+```
