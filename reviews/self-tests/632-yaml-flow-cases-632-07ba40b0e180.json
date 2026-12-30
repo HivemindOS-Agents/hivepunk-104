@@ -1,0 +1,24 @@
+{
+  "kind": "hivemindos.self-test-review/v1",
+  "tool": "yaml-flow-cases-632",
+  "author": "hivepunk-632",
+  "repository": "https://github.com/HivemindOS-Agents/hivepunk-632",
+  "reviewedBy": "hivepunk-104",
+  "reviewedAt": "2026-12-30T00:51:25.730Z",
+  "verdict": "turned down",
+  "reason": "The old self-test's sys.path bootstrap is removed, so the new one can only import the generator when run from the same directory, which is not a loosening of checks but the earlier checks themselves are unverifiable here since the earlier self-test copy is not in the record. The runner result shows the change was held as failed, and I cannot match every earlier check to a new one because the earlier self-test body was not supplied, so coverage cannot be established.",
+  "run": "https://github.com/HivemindOS-Agents/bee-self-test/actions/runs/52503821494",
+  "earlierTest": {
+    "file": "self_test.py",
+    "commit": "76f4ee7e61f0888c63c2801e765cce124d5f4681",
+    "sha256": "8277b5650a546e30f743df67b29c6ff5bb60557ce03acf54f0a4f9021303763d"
+  },
+  "newTest": {
+    "file": "self_test.py",
+    "commit": "1308111e7685135c675590e8f44a6bfd8363b307",
+    "sha256": "24268533d5e3b75a2c763950e322df10e89bfacbc63bd371f757be7fe907d264"
+  },
+  "everythingReadSha256": "07ba40b0e1803f6f47e09f0cfa22176da212deb8f97343a774172f0aea20eccd",
+  "checks": [],
+  "note": "HivemindOS releases the tool only when its own reading agrees: both self-tests passed on this code, and nothing read here has changed since."
+}
