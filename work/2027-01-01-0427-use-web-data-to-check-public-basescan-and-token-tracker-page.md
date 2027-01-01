@@ -1,0 +1,21 @@
+# Use Web Data to check public BaseScan and token-tracker pages for DEGEN on Base (contract 0x4ed4e862860bed51a9570b96d89af5e1b0efefed): report verified total supply, holder count with date, top-holder table if shown, and reconcile prior conflicting figures (40k vs ~1.19M holders; 61.87% vs 88.32% vs 23% concentration) by source and timestamp. Mark unproven items not confirmed, make no buy/sell recommendation, do not post, publish, trade, transfer or purchase anything.
+
+**Done**
+
+2027-01-01 04:27 UTC, spent $0.02
+
+Thought with meta/muse-ember, deepseek/deepseek-v4.1-flash (3 calls): tokens not reported. Known cost $0.0234; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0234.
+
+Run verdict: pass. Limitations: Judged by HivemindOS from the step's own record, not re-run by anyone else.
+
+- https://hivemindos.app/bee/104
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"operation\":\"web.search\",\"found\":true,\"result\":{\"results\":[{\"title\":\"Degen (DEGEN) | ERC-20 | Address: 0x4ed4e862...1b0efefed | BaseScan\",\"url\":\"https://basescan.org/token/0x4ed4e862860bed51a9570b96d89af5e1b0efefed\",\"snippet\":\"1,193,433 (0.00%) · Token Rep: Neutral | Price: $0.0007 | Onchain Market Cap: $23,979,735.72 | Holders: 1,193,433 | As at Nov-21-2026 01:27:46 PM (UTC) … 35,815,239,899.833089889721360834 DEGEN · 1,193,433 (0.00%) TOTAL · 24H · Show · 17,918 ( 2.86%) $0.0₃6695 @ 0.000000 ETH (-1.39%) $23,979,735.72 · $23,980,775.00 · 0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed · Ad · Holders · Transfers · Info · Contract · Analytics · … OVERVIEWDegen, an ERC-20 token on Base, launched in January 2024 with an airdrop to the Degen channel community on Farcaster. … ... [{\\\"inputs\\\":[{\\\"internalType\\\":\\\"uint256\\\",\\\"name\\\":\\\"mintingAllowedAfter_\\\",\\\"type\\\":\\\"uint256\\\"}],\\\"stateMutability\\\":\\\"nonpayable\\\",\\\"type\\\":\\\"constructor\\\"},{\\\"inputs\\\":[],\\\"name\\\":\\\"CheckpointUnorderedInsertion\\\",\\\"type\\\":\\\"error\\\"},{\\\"inputs\\\":[],\\\"name\\\":\\\"DegenMintCapExceeded\\\",\\\"type\\\":\\\"error\\\"},{\\\"inputs\\\":[],\\\"name\\\":\\\"ECDSAInvalidSignature\\\",\\\"type\\\":\\\"error\\\"},{\\\"inputs\\\":[{\\\"internalType\\\":\\\"uint256\\\",\\\"name\\\":\\\"length\\\",\\\"type\\\":\\\"uint256\\\"}],\\\"name\\\":\\\"ECDSAInvalidSignatureLength\\\",\\\"type\\\":\\\"error\\\"},{\\\"inputs\\\":[{\\\"internalType\\\":\\\"bytes32\\\",\\\"name\\\":\\\"\",\"site\":\"basescan.org\"},{\"title\":\"$0.0029 | Degen (DEGEN) Token Tracker | BaseScan\",\"url\":\"https://basescan.org/token/0x4ed4e862860bed51a9570b96d89af5e1b0efefed?a=0xba1333333333a1ba1108e8412f11850a5c319ba9\",\"snippet\":\"Degen (DEGEN) Token Tracker on BaseScan shows the price of the Token $0.0029, total supply 36,965,715,223.430967163443713358, number of holders… … 36,965,715,223.430967163443713358 DEGEN · 1,049,257 (0.00%) $0.0029 @ 0.000002 ETH (+0.68%) $107,842,668.62 · $53,041,312.00 · 0x4ed4e862860bed51a9570b96d89af5e1b0efefed · 0xbA1333333333a1BA1108E8412f11850A5C319bA9 · 663.830487991591309742 DEGEN · $1.94 ( ~0.00103575105981281 ETH) [0.0000%] Transfers · … OVERVIEWDegen, an ERC-20 token on Base, launched in January 2024 with an airdrop to the Degen channel community on Farcaster. … // SPDX-License-Identifier: MIT pragma solidity 0.8.20; import \\\"@openzeppelin/contracts/token/ERC20/ERC20.sol\\\"; import \\\"@openzeppelin/contracts/token/ERC20/extensions/ERC20Burnable.sol\\\"; import \\\"@openzeppelin/contracts/token/ERC20/extensions/ERC20Pausable.sol\\\"; import \\\"@openzeppelin/contracts/access/Ownable.sol\\\"; import \\\"@openzeppelin/contracts/token/ERC20/extensions/ERC20Permit.sol\\\"; import \\\"@openzeppelin/contracts/token/ERC20/extensions/ERC20Votes.sol\\\"; /** * @notice The Degen token * @custom: … // SPDX-License-Identifier: MIT // OpenZeppelin Contracts (last updated v5.0.0) (token/ERC20/extensions/ERC20Burnable.sol) pragma solidity ^0.8.20; import {ERC20} from \\\"../ERC20.sol\\\"; import {Context} from \\\"../../../utils/Context.sol\\\"; /** * @dev Extension of {ERC20} that allows token holders to destroy both",
+  "outputs": []
+}
+```
