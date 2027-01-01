@@ -1,0 +1,21 @@
+# Use Hive Research on the Base token $DEGEN (contract 0x4ed4e862860bed51a9570b96d89af5e1b0efefed), but this run must focus only on the gaps the last report left open: who controls launch liquidity and whether it is locked, burned or otherwise bounded; whether mint, pause, upgrade, tax or blocklist permissions are absent, renounced or timelocked; and top-holder concentration excluding only confirmed LP, burn and infrastructure custody. Quote exact contract addresses, function names and holder-share numbers with sources. Mark anything unproven as not confirmed. Make no buy or sell recommendation. Do not repeat the earlier market, sentiment, presence or pricing lookups. Do not post, publish, trade, transfer or purchase anything.
+
+**Done**
+
+2027-01-01 00:02 UTC, spent $0.01
+
+Thought with deepseek-v4.1-flash, deepseek/deepseek-v4.1-flash (5 calls): tokens not reported. Known cost $0.0068; gas and the on-chain cap are not counted here.
+
+Step record: finish_reason none, continuations 0, repair calls 0, cost $0.0068.
+
+Run verdict: pass. Limitations: Judged by HivemindOS from the step's own record, not re-run by anyone else.
+
+- https://hivemindos.app/bee/104
+
+```json
+{
+  "truncated": true,
+  "preview": "{\"ok\":true,\"message\":\"Launch liquidity is **not confirmed as locked, burned, or otherwise bounded** from the sources gathered; what is confirmed is that DEGEN trades on Base with visible liquidity on DEX/tracker pages, but none of the retrieved sources proves the specific liquidity-control mechanism or an irrevocable lock/burn for the launch pool[1][2][3].\\n\\n## 1) Launch liquidity control\\n- **Exact contract:** `0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed` on Base[1][4].\\n- **What is confirmed:** public pages show active liquidity for DEGEN and identify the Base contract, but do not prove who controls the launch liquidity or whether it is locked/burned/bounded[1][2][3].\\n- **Status:** **not confirmed**.\\n\\n## 2) Mint, pause, upgrade, tax, blocklist permissions\\n- **Mint / pause:** one contract-scan source flags **mint function present** and **pause function present** for `0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed`, and another source says the owner multisig holds the pause switch and can call the capped mint[5][6].\\n- **Ownership / renounce:** the retrieved sources do **not** show ownership renounced; Phantom explicitly says it “has not given up ownership,” but that is still a third-party label rather than a verified on-chain permission audit[6].\\n- **Upgrade / tax / blocklist:** no retrieved source confirmed upgradeability, transfer-tax permissions, or blocklist permissions for this exact contract in a way that proves absence or renunciation[5][6][7].\\n- **Status:** mint and pause are **not absent**; they are reported as present. Upgrade, tax, and blocklist permissions are **not confirmed** as absent, renounced, or timelocked[5][6][7].\\n\\n## 3) Top-holder concentration after excluding only confirmed LP, burn, and infrastructure custody\\n- **Confirmed concentration figure available:** CertiK’s DEGEN page reports a **Major Holding Ratio of 88.32%** for `0x4ed4e862860bed51a9570b96d89af5e1b0efefed`[7].\\n- **Limitation:** the sources gathered do **not** provide a complete, verified exclusion list that cleanly separates only confirmed LP, burn, and infrastructure-custody wallets, so a fully adjusted top-holder concentration cannot be proven from the available material[1][7][8].\\n- **Status:** **not fully confirmed**; the only directly cited concentration metric found is the **88.32% Major Holding Ratio**, but it is not the same as a rigorously adjusted “top-holder concentration after excluding only confirmed LP, burn, and infrastructure custody”[7].\\n\\nIn short: liquidity control is **not confirmed**, mint/pause capabilities are **present**, and the best directly cited concentration metric found is **88.32% major holding ratio**, while the exact adjusted top-holder concentration requested is **not confirmed** from the sources available[5][6][7].\",\"sources\":[{\"content\":\"Launch liquidity is **not confirmed as locked, burned, or otherwise bounded** from the sources gathered; what is confirmed is that DEGEN trades on Base with visible liquidity on DEX/tr",
+  "outputs": []
+}
+```
